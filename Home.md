@@ -1,0 +1,23 @@
+# About the Briar Rose Gaming Virtual Machine
+
+The **Briar Rose Gaming Virtual Machine** (short: **BRVM**) is a Wine-based Android emulation experience. The goal of the project is to emulate **videogames designed for Microsoft Windows** on **Android-powered smartphones and tablets**. The project includes **heavily modified ExaGear-like emulators**, and some **emulation samples**, which are slightly modified copies of **popular PC games**, that are fully or partially compatible with **ExaGear**, **Box64Droid** and **Winlator**, including **BRVM releases**.
+
+## BRVM Logo
+![](https://user-images.githubusercontent.com/44730743/262770045-99e5da16-9d12-4d04-9473-4d3393e98482.gif)
+
+The logo of the project features **Sleeping Beauty** and **Snow White** from **Shrek the Third**, a **DreamWorks animated film**. It is set by default on Termux releases of BRVM as a desktop wallpaper.
+
+## Project History
+The project development has been started in **July 2021**, as experimenting in emulation of **Shrek 2: The Game** by **KnowWonder** and **Hard Truck 2: King of the Road** by **SoftLab-Nsk** on Android. These two games were successfully run on early versions of **VirGL Overlay** by **mittorn** on **Redmi Note 9 Pro** using **ExaGear Windows Emulator** by **Eltechs**. Before December 2021, they were full of artifacts on Adreno GPUs, and showed a black screen on Mali GPUs.
+### VirtIO-GPU
+In January-March 2022, VirtIO-GPU was **the only way** to play Hard Truck 2: King of the Road and Shrek 2: The Game on an unrooted Redmi Note 9 Pro without artifacts. Initially it was called **VTest Launcher** and was developed by **Grima04**, was working only on rooted devices, but later some Chinese developers made it working **without root** by modifying the **Linux distribution inside ExaGear**. Games run in VirtIO-GPU had **no more than 15 frames per second** during gameplay.
+### VirGL Overlay 0.0.7 and Turnip + Zink 11.06.2022 by alexvorxx
+In June 2022, **alexvorxx** created graphic libraries for ExaGear by fixing thousands of bugs which caused artifacts in games emulated in ExaGear. In July 2022, the first pre-release builds of BRVM successfully run some games **at full speed** on **Redmi Note 9 Pro**, such as **Hard Truck 2: King of the Road**, including **beta 4.x-5.x versions** by **ValuSoft**, **Shrek 2: The Game**, and **Need for Speed** games released between 2003 and 2006 by **EA Games**. Until spring 2023, the Need for Speed series required **disabling audio** to **prevent freezing on mid-range Qualcomm Snapdragon processors**, caused by **well-known bugs of ExaGear**.
+### Emulating Windows games in Termux
+Developers **Herick75**, **Ilya114** and **olegos2** created Termux scripts that install **Box86/64** and **Wine** on Android devices. Those projects allowed to play original **Need for Speed** (EA Games) and **Grand Theft Auto** (Rockstar Games) without freezes, and at full speed, and also with **high-poly character and vehicle mods**, on mid-range Snapdragon processors. Such games as **BioShock 2** by **2K Games** and **Grand Theft Auto IV** by **Rockstar Games**, were still unplayable on mid-range Snapdragon processors. In August 2023, some Box64-based projects have been also attached to BRVM.
+### Winlator
+Developer **brunodev85** created another Box64- and Wine-based emulator, in August 2022, with a modified ExaGear frontend. It successfully ran **BioShock 2** and **Grand Theft Auto IV** on **Redmi Note 9 Pro** and **Xiaomi Pad 5**. Some Chinese developers fixed bugs that caused those games to crash randomly on Winlator. That emulator currently does not have the BRVM logo, but it is uploaded to the repository as a **non-BRVM alternative** along with **ExaGear HUGO 5 in 1** because those emulators are still needed for some games.
+### Games that run on old and ultrabudget devices
+On ultra low-end (Cortex-A53) smartphones, the **Hard Truck 2 beta 5.3** and **Shrek 2: The Game** with lowered graphics configuration were run at 15 to 20 frames per second on **Galaxy J7 2016**, with **Astrako**'s custom **Project Treble based firmwares**. To save space in a 16GB storage, the **BRVM 2.0-Silver** got an alternative **150MB cache** based on the cache from **ExaGear HUGO 5 in 1**.
+## Current Project Status
+The Briar Rose Virtual Machine runs **about 40%** DirectX 9.0 games
