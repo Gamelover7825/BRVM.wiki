@@ -5,7 +5,7 @@ The **Briar Rose Gaming Virtual Machine** (short: **BRVM**) is a Wine-based Andr
 ## BRVM Logo
 ![](https://user-images.githubusercontent.com/44730743/262770045-99e5da16-9d12-4d04-9473-4d3393e98482.gif)
 
-The logo of the project features **Sleeping Beauty** and **Snow White** from **Shrek the Third**, a **DreamWorks animated film**. It is set by default on Termux releases of BRVM as a desktop wallpaper.
+The logo of the project features **Sleeping Beauty** and **Snow White** from **Shrek the Third**, a **DreamWorks animated film**. It is set by default in Termux releases of BRVM as a desktop wallpaper.
 
 ## Project History
 The project development has been started in **July 2021**, as experimenting with emulation of **Shrek 2: The Game** by **KnowWonder** and **Hard Truck 2: King of the Road** by **SoftLab-Nsk** on Android. These two games were successfully run on early versions of **VirGL Overlay** by **mittorn** on **Redmi Note 9 Pro** using **ExaGear Windows Emulator** by **Eltechs**. Before December 2021, they were full of artifacts on Adreno GPUs, and showed a black screen on Mali GPUs.
