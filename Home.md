@@ -18,6 +18,6 @@ Developers **Herick75**, **Ilya114** and **olegos2** created Termux scripts that
 ### Winlator
 Developer **brunodev85** created another Box64- and Wine-based emulator, in August 2022, with a modified ExaGear frontend. Some time later, a blogger **FoxRain** created a modification named **Winlator AFEI 1.1.14** with fixes for memory leaks on 6 GB RAM devices. It successfully ran **BioShock**, **BioShock 2** and **Grand Theft Auto IV** on **Redmi Note 9 Pro** and **Xiaomi Pad 5**. Winlator is not attached to the BRVM project because it is hardcoded, but the versions 1.0 and AFEI 1.1.14 are uploaded to the repository as **non-BRVM alternatives**.
 ### Games that run on old and ultrabudget devices
-On ultra low-end (Cortex-A53) smartphones, **Hard Truck 2 beta 5.3** and **Shrek 2: The Game**, with lowered graphics configuration, were run at 15 to 20 frames per second, on **Galaxy J7 2016**, with **Astrako**'s custom **Project Treble based firmwares**. To save space in a 16GB storage, a lightweight **standalone 2.0.5 version** has been created.
+On ultra low-end (Cortex-A53) smartphones, **Hard Truck 2 beta 5.3** and **Shrek 2: The Game**, with lowered graphics configuration, were run at 15 to 20 frames per second, on **Galaxy J7 2016**, with **Astrako**'s custom **Project Treble based firmwares**. To save space in a 16GB storage, a lightweight **standalone 2.0.5 version** of BRVM has been released.
 ## Current Project Status
 The Briar Rose Virtual Machine runs **about 40%** DirectX 9.0 games
