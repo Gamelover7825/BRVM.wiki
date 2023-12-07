@@ -26,4 +26,4 @@ Developer **brunodev85** created another Box64- and Wine-based emulator, in Augu
 ### glibc prefix for Termux - BriarRoseVM 2.5 - present
 Developer **JeezDisReez** created a package that allows to run Box86 / Box64 and Wine natively on Android. Some games began to work much faster than before. User **olegos2** who developed the **Termux-box** and **Mobox** scripts, found the correct Box64 settings for heavier Unreal Engine games. The BioShock dilogy, on the Mobox-based **BriarRoseVM 2.6** release, became playable on **Redmi Note 9 Pro** and **Xiaomi Pad 5** at **almost full speed**, using **DXVK 0.96** for the first part running in DirectX 10 mode, and **DXVK 2.2.4-gplasync** for the second part running in DirectX 9 mods.
 ## Current Project Status
-The Briar Rose Virtual Machine runs **about 40%** DirectX 9.0 games
+The Briar Rose Virtual Machine runs **about 45%** DirectX 9.0 games
