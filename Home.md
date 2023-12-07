@@ -12,7 +12,7 @@ The project development has been started in **July 2021**, as experimenting with
 ### VirtIO-GPU
 In January-March 2022, VirtIO-GPU was **the only way** to play Hard Truck 2: King of the Road and Shrek 2: The Game on an unrooted Redmi Note 9 Pro without artifacts. Initially it was called **VTest Launcher** and was developed by **Grima04**, was working only on rooted devices, but later some Chinese developers made it working **without root** by modifying the **Linux distribution inside ExaGear**. Games run in VirtIO-GPU had **no more than 15 frames per second** during gameplay.
 ### VirGL Overlay 0.0.7 and Turnip + Zink 11.06.2022 by alexvorxx
-![](https://github.com/Gamelover7825/BRVM/blob/main/resources/oldlogo.png)
+![](https://github.com/Gamelover7825/BRVM/blob/main/resources/oldlogo_small.png)
 
 _The old logo of BriarRoseVM features Sleeping Beauty from Shrek the Third in grayscale and sepia effects._
 
