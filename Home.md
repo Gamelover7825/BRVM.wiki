@@ -31,4 +31,4 @@ The logo prior to version 2.0 features Sleeping Beauty from **Shrek the Third**,
 ### New Logo
 ![](https://user-images.githubusercontent.com/44730743/262770045-99e5da16-9d12-4d04-9473-4d3393e98482.gif)
 
-The logo since version 2.0.5 features Sleeping Beauty from Shrek the Third, together with **Snow White, from the same film**, in original colors. It is set by default in BRVM since version 2.0.5 as a desktop wallpaper.
+The logo since version 2.0.5 features Sleeping Beauty from Shrek the Third, together with **Snow White, from the same film**, in original colors. It is set in the virtual machine as the default desktop wallpaper.
