@@ -25,8 +25,10 @@ Developer **JeezDisReez** created a package that allows to run Box86 / Box64 and
 The project name is based on the protagonist of one of the favorite fairy tales of the main developer's childhood, **The Beauty Sleeping in the Wood** (Charles Perrault, 1697). The version of that fairy tale by the Brothers Grimm (1812), is named **Dornröschen**, which means **Little Briar Rose**.
 ### Old Logo
 ![](https://github.com/Gamelover7825/BRVM/blob/main/resources/oldlogo_small.png)
+
 The logo prior to version 2.0 features Sleeping Beauty from **Shrek the Third**, a **2007 DreamWorks animated film**, in **sepia** and **grayscale** effects.
 
 ### New Logo
 ![](https://user-images.githubusercontent.com/44730743/262770045-99e5da16-9d12-4d04-9473-4d3393e98482.gif)
+
 The logo since version 2.0.5 features Sleeping Beauty from Shrek the Third, together with **Snow White, from the same film**, in original colors. It is set by default in BRVM since version 2.0.5 as a desktop wallpaper.
