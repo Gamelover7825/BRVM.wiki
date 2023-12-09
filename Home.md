@@ -1,6 +1,6 @@
 # About the Briar Rose Gaming Virtual Machine
 
-The **Briar Rose Gaming Virtual Machine** (short: **BRVM**) is a Wine-based Android emulation experience. The goal of the project is to emulate **videogames designed for Microsoft Windows** on **Android-powered smartphones and tablets**. The project includes **heavily modified ExaGear-like emulators**, and some **emulation samples**, which are slightly modified copies of **popular PC games**, that are fully or partially compatible with **ExaGear**, **Box64Droid** and **Winlator**, including **BRVM releases**.
+The **Briar Rose Gaming Virtual Machine** (short: **BRVM**) is a Wine-based Android emulation experience. The goal of the project is to emulate specific **videogames designed for Microsoft Windows** on **Android-powered smartphones and tablets**. The project includes **heavily modified ExaGear-like emulators**, and some **emulation samples**, which are slightly modified copies of **popular PC games**, that are fully or partially compatible with **ExaGear**, **Box64Droid** and **Winlator**, including **BRVM releases**.
 
 ## BRVM Logo
 ![](https://user-images.githubusercontent.com/44730743/262770045-99e5da16-9d12-4d04-9473-4d3393e98482.gif)
