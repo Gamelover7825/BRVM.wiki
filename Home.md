@@ -21,12 +21,12 @@ Developer **brunodev85** created another Box64- and Wine-based emulator, in Augu
 Developer **JeezDisReez** created a package that allows to run Box86 / Box64 and Wine natively on Android. Some games began to work much faster than before. User **olegos2** who developed the **Termux-box** and **Mobox** scripts, found the correct Box64 settings for heavier Unreal Engine games. The BioShock dilogy, on the Mobox-based **BriarRoseVM 2.6** release, became playable on midrange Snapdragon SoCs at **almost full speed**, using **DXVK 0.96** for the first part running in DirectX 10 mode, and **DXVK 2.2.4-gplasync** for the second part running in DirectX 9 mode.
 
 ## Project Name and Logo
+### Name Origin
+The project name is based on the protagonist of one of the favorite fairy tales of the main developer's childhood, **The Beauty Sleeping in the Wood** (Charles Perrault, 1697). The version of that fairy tale by the Brothers Grimm (1812), is named **Dornröschen**, which means **Little Briar Rose**.
 ### Old Logo
 ![](https://github.com/Gamelover7825/BRVM/blob/main/resources/oldlogo_small.png)
-
-The project name and logo are based on a popular French fairy tale, **La Belle au bois dormant**, published by Charles Perrault in 1697, which is known in English as **Sleeping Beauty**. The Brothers Grimm named it **Dornröschen**, which can be translated into English as **Little Briar Rose**. The logo prior to version 2.0 features one of the favorite characters of the main developer's childhood, **Sleeping Beauty** from **Shrek the Third**, a **DreamWorks animated film**, in **sepia** and **grayscale** effects.
+The logo prior to version 2.0 features Sleeping Beauty from **Shrek the Third**, a **2007 DreamWorks animated film**, in **sepia** and **grayscale** effects.
 
 ### New Logo
 ![](https://user-images.githubusercontent.com/44730743/262770045-99e5da16-9d12-4d04-9473-4d3393e98482.gif)
-
-The logo since version 2.0.5 features **Sleeping Beauty** and **Snow White** from **Shrek the Third**, in original colors. It is set by default in BRVM since version 2.0.5 as a desktop wallpaper.
+The logo since version 2.0.5 features Sleeping Beauty from Shrek the Third, together with **Snow White, from the same film**, in original colors. It is set by default in BRVM since version 2.0.5 as a desktop wallpaper.
