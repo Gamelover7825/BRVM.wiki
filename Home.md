@@ -23,8 +23,10 @@ Developer **JeezDisReez** created a package that allows to run Box86 / Box64 and
 ## Project Name and Logo
 ### Old Logo
 ![](https://github.com/Gamelover7825/BRVM/blob/main/resources/oldlogo_small.png)
+
 The project name and logo are based on a popular French fairy tale, **La Belle au bois dormant**, published by Charles Perrault in 1697, which is known in English as **Sleeping Beauty**. The Brothers Grimm named it **Dornröschen**, which can be translated into English as **Little Briar Rose**. The logo prior to version 2.0 features one of the favorite characters of the main developer's childhood, **Sleeping Beauty** from **Shrek the Third**, a **DreamWorks animated film**, in **sepia** and **grayscale** effects.
 
 ### New Logo
 ![](https://user-images.githubusercontent.com/44730743/262770045-99e5da16-9d12-4d04-9473-4d3393e98482.gif)
+
 The logo since version 2.0.5 features **Sleeping Beauty** and **Snow White** from **Shrek the Third**, in original colors. It is set by default in BRVM since version 2.0.5 as a desktop wallpaper.
