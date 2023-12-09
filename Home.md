@@ -22,7 +22,7 @@ Developer **JeezDisReez** created a package that allows to run Box86 / Box64 and
 
 ## Project Name and Logo
 ### Name Origin
-The project name is based on the protagonist of one of the favorite fairy tales of the main developer's childhood, **The Beauty Sleeping in the Wood** (Charles Perrault, 1697). The version of that fairy tale by the Brothers Grimm (1812), is named **Dornröschen**, which means **Little Briar Rose**.
+The project name is based on the protagonist of one of the favorite fairy tales of the main developer's childhood, **The Sleeping Beauty in the Woods** (Charles Perrault, 1697). The version of that fairy tale by the Brothers Grimm (1812), is named **Dornröschen**, which means **Little Briar Rose**.
 ### Old Logo
 ![](https://github.com/Gamelover7825/BRVM/blob/main/resources/oldlogo_small.png)
 
