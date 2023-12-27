@@ -18,7 +18,7 @@ In summer 2023, developer **brunodev85** created another Box64- and Wine-based e
 ### glibc prefix for Termux | BriarRoseVM 2.5 - 2.6
 In autumn 2023, developer **JeezDisReez** created a Termux package that allows to run Box86/64 and Wine natively on Android. The first glibc-based Termux script was developed by **Pipetto-crypto** as **Androbox**. Some time later, the **Termux-box** developer, **olegos2**, created a glibc version of his project, named **Mobox**, and found the correct dynamic recompiler settings for some heavier games. The BioShock dilogy, on the Mobox-based **BRVM 2.6** release, became playable on midrange Snapdragon SoCs at **almost full speed**, using **DXVK 0.96** for the first part running in DirectX 10 mode, and **DXVK 2.2.4-gplasync** for the second part running in DirectX 9 mode.
 ### Games that run on old and ultrabudget devices
-Unfortunately, the only Wine-based emulator that runs games on such devices, is ExaGear. Using the BRVM 2.0.5 release, **Shrek 2: The Game**, and a beta version of **Hard Truck 2: King of the Road** (**Hard Truck 2 v5.3** by **ValuSoft**), were run at 15 to 20 frames per second, with lowered graphics, on **Galaxy J7 2016**, with **Astrako**'s **Treble-based custom firmwares**.
+Unfortunately, the only Wine-based emulator that runs games on such devices, is ExaGear. Using the BRVM 2.0.5 release, **Shrek 2: The Game**, and a beta version of **Hard Truck 2: King of the Road** (**Hard Truck 2 v5.3** by **ValuSoft**), were run at 15 to 20 frames per second, with lowered graphics, on **Galaxy J7 2016**, with **Astrako**'s **Treble-based custom firmware**.
 
 ## Project Name and Logo
 ### Name Origin
