@@ -2,9 +2,6 @@
 
 The **Briar Rose Gaming Virtual Machine** (short: **BRVM**) is an experience of videogame emulation on Android smartphones and tablets. The goal of the project is to optimize **Termux packages** that run applications designed for Microsoft Windows, **for specific videogames**. Formerly, **modifications of ExaGear Windows Emulator** were made by BRVM, but discontinued due to compatibility issues.
 
-## What does the project consist of
-The project includes **modified ExaGear-like emulators** with some **defaulted settings required by specific game engines**, and some **slightly modified copies of PC games**, that are pre-configured for **ExaGear-like emulators**, usually **specific versions of BRVM**.
-
 ## Project History
 The project development has been started in **summer 2021**, as experimenting with emulation of **Shrek 2: The Game** by **KnowWonder** and **Hard Truck 2: King of the Road** by **SoftLab-Nsk** on Android. Those two games were successfully run on **ExaGear Windows Emulator** by **Eltechs**, using the earliest versions of **VirGL Overlay** by **mittorn**, on **Redmi Note 9 Pro**. Many other games on ExaGear, **either froze or crashed at startup**, especially on **mid-range Snapdragon processors**. Until winter 2021-2022, games run using VirGL, were **full of graphical bugs** on **Adreno GPUs**, and **showed a black screen** on **Mali GPUs**.
 ### VirtIO-GPU
