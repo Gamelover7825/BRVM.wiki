@@ -16,7 +16,7 @@ In autumn 2023, developer **JeezDisReez** created a Termux package **glibc** tha
 On **April 16, 2024**, the version **2.8** was marked as **the first stable release**, and previous development versions are no longer available.
 
 ## New stage of development
-On May 10, 2024, the **WoW64 variant** of olegos2's Mobox project, started to run **Grand Theft Auto V** by **Rockstar Games**, with potato graphics mod, and without crashes on **6 GB RAM** devices. All new development versions since **2.16** have been placed into a separate repository.
+On May 10, 2024, the **WoW64 variant** of olegos2's Mobox project, started to run **Grand Theft Auto V**, with potato graphics mod and very light traffic, to greatly reduce crashes on **6 GB RAM** devices. All new development versions since **2.16** have been placed into a separate repository.
 
 ## Project Name and Logo
 ### Name Origin
