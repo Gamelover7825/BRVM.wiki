@@ -16,7 +16,7 @@ In autumn 2023, developer **JeezDisReez** created a Termux package **glibc** tha
 On **April 16, 2024**, the version **2.8** was marked as **the first stable release**, and previous development versions are no longer available.
 
 ## New stage of development
-The development version **2.16**, based on the **WoW64 variant** of olegos2's Mobox project, released in May 2024, started to run **Grand Theft Auto V** and **BioShock Remastered**, with very low graphic settings, to greatly reduce crashes. On **6 GB RAM** devices, such heavy games still crash sometimes. All new development versions and their tested games are placed into a separate repository.
+The development version **2.16**, based on the **WoW64 variant** of olegos2's Mobox project, released in May 2024, started to run **Grand Theft Auto V** and **BioShock Remastered**, with very low graphic settings, to greatly reduce crashes. On some **6 GB RAM** devices, such heavy games still crash sometimes. All new development versions and their tested games are placed into a separate repository.
 
 ## Project Name and Logo
 ### Name Origin
