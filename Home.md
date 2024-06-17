@@ -18,7 +18,7 @@ On **April 16, 2024**, the version **2.8** was marked as **the first stable rele
 ## New stage of development
 The development version **2.16**, based on the **WoW64 variant** of olegos2's Mobox project, released in May 2024, started to run **Grand Theft Auto V** and **BioShock Remastered**, with very low graphic settings, to greatly reduce crashes. On some **6 GB RAM** devices, such heavy games still crash sometimes. All new development versions and their tested games are placed into a separate repository.
 
-In June 2024, **Need for Speed: Rivals** was run on version **2.16** with much higher FPS than on 2.8. Currently, that game has **some issues with on-screen controls** and low stability on **6 GB RAM**.
+In June 2024, **Need for Speed: Rivals** was run on version **2.16** with much higher FPS than on 2.8. Currently, that game has several issues such as **bugged on-screen controls** and **low stability on 6 GB RAM**.
 
 ## Project Name and Logo
 ### Name Origin
