@@ -1,6 +1,6 @@
 ![](https://github.com/Gamelover7825/BRVM/blob/main/resources/brvm_logo_large.png)
 
-The **Briar Rose Gaming Virtual Machine** (short: **BRVM**) is an experience of videogame emulation on Android smartphones and tablets. The project is based on emulator applications and Termux packages that run **IBM PC compatible applications** using Linux and Wine. The goal of the project is to optimize the emulators for **maximum stability and performance** and **minimum RAM usage** in a **specific range of videogames**.
+The **Briar Rose Gaming Virtual Machine** (short: **BRVM**) is an experience of videogame emulation on Android smartphones and tablets. The project is based on emulator applications and Termux packages that run **IBM PC compatible applications** using Linux and Wine. The goal of the project is to optimize the emulators for **maximum stability and performance** with **minimum RAM usage** in a **specific range of videogames**.
 
 As of spring 2024, BRVM is mainly based on the Termux package **Mobox**. Formerly, **modifications of ExaGear Windows Emulator** were made by the project, but discontinued due to compatibility issues.
 
