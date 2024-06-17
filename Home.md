@@ -18,6 +18,8 @@ On **April 16, 2024**, the version **2.8** was marked as **the first stable rele
 ## New stage of development
 The development version **2.16**, based on the **WoW64 variant** of olegos2's Mobox project, released in May 2024, started to run **Grand Theft Auto V** and **BioShock Remastered**, with very low graphic settings, to greatly reduce crashes. On some **6 GB RAM** devices, such heavy games still crash sometimes. All new development versions and their tested games are placed into a separate repository.
 
+In June 2024, **Need for Speed: Rivals** was run on version **2.16** with **much higher FPS than on 2.8**. Currently, that game has some issues with on-screen controls.
+
 ## Project Name and Logo
 ### Name Origin
 The project name is based on the protagonist of one of the favorite fairy tales of the main developer's childhood, **The Sleeping Beauty in the Woods** (Charles Perrault, 1697). The version of that fairy tale by the Brothers Grimm (1812), is named **Dornröschen**, which means **Little Briar Rose**.
