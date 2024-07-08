@@ -22,6 +22,8 @@ The development version **2.16**, based on the **WoW64 variant** of olegos2's Mo
 
 In June 2024, **Need for Speed: Rivals** and **Need for Speed: Most Wanted (2012)** were run on version **2.16** with much higher FPS than on 2.8. Currently, those games have several issues such as **bugged on-screen controls** and **low stability on 6 GB RAM**.
 
+In July 2024, a variant of the version 2.8 **for Mali GPU** was released, but currently it runs only lightweight games at playable FPS.
+
 ## Project Name and Logo
 ### Name Origin
 The project name is based on the protagonist of one of the favorite fairy tales of the main developer's childhood, **The Sleeping Beauty in the Woods** (Charles Perrault, 1697). The version of that fairy tale by the Brothers Grimm (1812), is named **Dornröschen**, which means **Little Briar Rose**.
