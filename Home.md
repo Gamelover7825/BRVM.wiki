@@ -26,7 +26,7 @@ In July 2024, a variant of the version 2.8 **for Mali GPU** was released, but cu
 
 ## Project Name and Logo
 ### Name Origin
-The project name is based on the protagonist of one of the favorite fairy tales of the main developer's childhood, **The Sleeping Beauty in the Woods** (Charles Perrault, 1697). The version of that fairy tale by the Brothers Grimm (1812), is named **Dornröschen**, which means **Little Briar Rose**.
+The project name is based on one of the favorite fairy tale characters of the main developer's childhood, **Sleeping Beauty**. In German, she is named **Dornröschen**, which means **Little Briar Rose**.
 ### Old Logo
 ![](https://github.com/Gamelover7825/BRVM/blob/main/resources/oldlogo_small.png)
 
