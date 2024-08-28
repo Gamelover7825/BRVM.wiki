@@ -25,7 +25,7 @@ In spring 2023, some developers created scripts that install **Box86/64** and **
 
 Some builds of the Termux scripts have been also attached to the BRVM project in August-September 2023 as versions **2.1** and **2.1.1**. The **2.1.4** version, released in February 2024, was the first version with playable FPS in **Grand Theft Auto IV** and some other heavy games.
 ### Emulating Windows games in Termux using glibc prefix - versions 2.5 to 2.8
-In autumn 2023, developer **JeezDisReez** created a Termux package **glibc** that allows to run Box86/64 and Wine natively on Android. It was firstly used in **Pipetto-crypto**'s **Androbox** project (BRVM **2.5**) and the updated version of Ilya114's **Box64Droid** (BRVM **2.5.1**).
+In autumn 2023, developer **JeezDisReez** created a Termux package **glibc** that allows to run Box86/64 and Wine natively on Android. It was firstly used in **Pipetto-crypto**'s **Androbox** project (BRVM **2.5**) and the updated version of **Ilya114**'s **Box64Droid** (BRVM **2.5.1**).
 
 Some time later, the **Termux-box** developer, **olegos2**, created a glibc version of his project, named **Mobox**, and found the correct dynamic recompiler settings for some games that were unplayable before. The **BioShock dilogy**, on Mobox, including the **2.6** and **2.7** versions of BRVM, based on it in **winter 2023-24**, became playable on midrange Snapdragon SoCs at **almost full speed**, using **DXVK prior to 0.96** for the first part running in **DirectX 10** mode, and **DXVK 1.10.3 or above** for the second part running in **DirectX 9** mode.
 
