@@ -16,6 +16,7 @@ In spring 2023, some developers created scripts that install **Box86/64** and **
 In autumn 2023, developer **JeezDisReez** created a Termux package **glibc** that allows to run Box86/64 and Wine natively on Android. It was firstly used in **Pipetto-crypto**'s **Androbox** project. Some time later, the **Termux-box** developer, **olegos2**, created a glibc version of his project, named **Mobox**, and found the correct dynamic recompiler settings for some games that were unplayable before. The **BioShock dilogy**, on Mobox, and the **BRVM 2.6** release, based on it, became playable on midrange Snapdragon SoCs at **almost full speed**, using **DXVK prior to 0.96** for the first part running in **DirectX 10** mode, and **DXVK 1.10.3 or above** for the second part running in **DirectX 9** mode. In January 2024, the updated release, **BRVM 2.7**, ran **Grand Theft Auto IV**, but the game needs the city to be empty for playable FPS. The **BRVM 2.8** version, released in March 2024, ran Grand Theft Auto IV **at playable FPS, even with original traffic configuration**, also **greatly reduced freezes** in **Need for Speed: Underground 2** with mods.
 
 On **April 16, 2024**, the version **2.8** was marked as **the first stable release**, and previous development versions are no longer available.
+
 On **August 28, 2024**, the last ExaGear-based versions (**2.0.5**, **2.0.5.1**) were re-uploaded to the development repository as **archived versions** because they may be still needed for some non-Qualcomm SoC users.
 
 ## New stage of development
