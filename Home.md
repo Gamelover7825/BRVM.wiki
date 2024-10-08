@@ -29,7 +29,7 @@ In autumn 2023, developer **JeezDisReez** created a Termux package **glibc** tha
 
 Some time later, the **Termux-box** developer, **olegos2**, created a glibc version of his project, named **Mobox**, and found the correct dynamic recompiler settings for some games that were unplayable before. The **BioShock dilogy**, on Mobox, including the **2.6** and **2.7** versions of BRVM, based on it in **winter 2023-24**, became playable on midrange Snapdragon SoCs at **almost full speed**, using **DXVK prior to 0.96** for the first part running in **DirectX 10** mode, and **DXVK 1.10.3 or above** for the second part running in **DirectX 9** mode.
 
-On **March 20, 2024**, the updated version of BRVM, **2.8**, ran Grand Theft Auto IV at higher FPS than 2.1.4, and also **greatly reduced freezes** in **Need for Speed: Underground 2** with mods. That version was marked as **the first stable release** on **April 16, 2024**, and all new development versions are placed into a separate repository.
+On **March 20, 2024**, the updated version of BRVM, **2.8**, ran Grand Theft Auto IV at higher FPS than 2.1.4, and also **greatly reduced freezes** in **Need for Speed: Underground 2** with mods. That version was marked as **the first stable release** on **April 16, 2024**, all outdated versions were deleted, and all new development versions are placed into a separate repository.
 
 ## New stage of development
 The development version **2.16**, based on the **WoW64 variant** of olegos2's Mobox project, released in May 2024, started to run **Grand Theft Auto V** and **BioShock Remastered**, with very low graphic settings, to greatly reduce crashes. On **6 GB RAM** devices, such heavy games still have crash issue.
