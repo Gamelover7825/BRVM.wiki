@@ -40,6 +40,8 @@ In July 2024, a variant of the version 2.8 **for Mali GPU** was released, but cu
 
 In August 2024, a new development version **2.8.1** was released, based on an older version of Mobox. Compared to 2.8, it breaks some games, for example, **Need for Speed: Underground 2** is unstable when playing with mods, and many heavy games run slowly. But **BioShock** does no longer have broken textures.
 
+In September-October 2024, **some more experimental pre-configured games** were uploaded to the development repository. Those games have **major compatibility issues** on BRVM, but you can play them on a physical PC, or try another emulator, **Winlator**, **MiceWine** or **Horizon** for example.
+
 ## Project Name and Logo
 ### Name Origin
 The project name is based on one of the favorite fairy tale characters of the main developer's childhood, **Sleeping Beauty**. In German, she is named **Dornröschen**, which means **Little Briar Rose**.
