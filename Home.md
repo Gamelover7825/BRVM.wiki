@@ -32,11 +32,9 @@ Some time later, the **Termux-box** developer, **olegos2**, created a glibc vers
 On **March 20, 2024**, the updated version of BRVM, **2.8**, ran Grand Theft Auto IV at higher FPS than 2.1.4, and also **greatly reduced freezes** in **Need for Speed: Underground 2** with mods. That version was marked as **the first stable release** on **April 16, 2024**, all outdated versions were deleted, and all new development versions are placed into a separate repository.
 
 ## New stage of development
-The development version **2.16**, based on the **WoW64 variant** of olegos2's Mobox project, released in May 2024, started to run **Grand Theft Auto V** and **BioShock Remastered**, with very low graphic settings, to greatly reduce crashes. On **6 GB RAM** devices, such heavy games still have crash issue.
+The development version **2.16**, based on the **WoW64 variant** of olegos2's Mobox project, released in May 2024, started to run **Grand Theft Auto V**, with very low graphic settings, to greatly reduce crashes. On **6 GB RAM** devices, such heavy games still have crash issue.
 
 In June 2024, **Need for Speed: Rivals** and **Need for Speed: Most Wanted (2012)** were run on version **2.16** with much higher FPS than on 2.8. Currently, those games have several issues such as **bugged on-screen controls** and **low stability on 6 GB RAM**.
-
-In July 2024, a variant of the version 2.8 **for Mali GPU** was released, but currently it runs only a few lightweight games at playable FPS.
 
 In August 2024, a new development version **2.8.1** was released, based on an older version of Mobox. Compared to 2.8, it breaks some games, for example, **Need for Speed: Underground 2** is unstable when playing with mods, and many heavy games run slowly. But **BioShock** does no longer have broken textures.
 
